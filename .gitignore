@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Large, local-only datasets and training artifacts for CV exam
+_cv_exam_work/
+outputs/
+runs/
+*.pt
+*.pth
+*.ckpt
+annotated_dataset.zip
