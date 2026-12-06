@@ -2,7 +2,7 @@
 
 ## Запуск
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lisitsynapolya23-star/CV-course/blob/exam/base-object-detection/exam/basic_detection.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lisitsynapolya23-star/CV-course/blob/25db8fdcf814d49d64beb423fba03e2d9e746a06/exam/basic_detection.ipynb)
 
 1. Откройте ноутбук.
 2. Runtime → Change runtime type → GPU (T4 или лучше).
